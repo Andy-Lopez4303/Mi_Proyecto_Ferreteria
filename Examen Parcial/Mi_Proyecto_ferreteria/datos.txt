@@ -1,0 +1,3 @@
+1990245286;Martillo;100.0;2;Trupper;Herramienta
+471232315;Piso;100.0;15;Piso;Material
+35939357;Toma corriente;20.0;35;electrico;Material
